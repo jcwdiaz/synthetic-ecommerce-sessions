@@ -52,6 +52,8 @@ jupyter notebook synthetic_ecommerce_sessions.ipynb
 
 Python, TensorFlow/Keras, scikit-learn, imbalanced-learn, Pandas, NumPy, Matplotlib
 
+Built with AI assistance (Claude).
+
 ## Author
 
 Juan-Carlos Diaz | [LinkedIn](https://linkedin.com/in/jcwonder)
